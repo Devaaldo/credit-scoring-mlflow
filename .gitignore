@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# MLflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Data — keep schema, exclude raw files
+data/*.csv
+data/*.parquet
+!data/.gitkeep
+
+# Artifacts generated at runtime
+feature_importances.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
